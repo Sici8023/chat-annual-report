@@ -12,15 +12,25 @@
 
 ## 怎么用
 
-1. 在 ChatGPT 点头像 → 设置 → 数据控制 → 导出数据。收到通知后下载原始 ZIP，无需解压。导出最长可能要等 7 天，设置里申请的下载链接 24 小时内有效。[官方导出说明](https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data)
-2. 在本仓库 **Releases** 中下载 `年度报告v1.0.zip`。
-3. 在 Codex 里把安装包和 ChatGPT 原始导出包一起发过去，再发送下面这段话。
+### 1. 导出 ChatGPT 数据
 
-   > 请安装我上传的对话年册 Skill，在当前对话中用原始导出包生成我的 2026 年报。如果已经安装旧版，请先备份再替换。
+打开 ChatGPT → 头像 → 设置 → 数据控制 → 导出数据。收到通知后下载原始 ZIP，无需解压。导出最长可能要等 7 天，下载链接 24 小时内有效。[官方导出说明](https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data)
 
-4. 回复 **1** 只统计 ChatGPT，回复 **2** 加入本机同账号的 Codex 记录（含归档）。
+### 2. 在 Windows 版 Codex 里安装并生成
 
-生成后可以拿到十张单图、总览和长图。
+**用 GitHub 链接安装**  
+把 ChatGPT 导出 ZIP 发到 Codex，再复制下面这段话。
+
+> 请从 https://github.com/Sici8023/chat-annual-report/releases/tag/v1.0 的 Assets 下载并安装对话年册 Skill。用我上传的 ChatGPT 导出包，在当前对话中生成我的 2026 年报。
+
+**手动下载 ZIP**  
+如果 Codex 下载不了，打开 [v1.0 发布页](https://github.com/Sici8023/chat-annual-report/releases/tag/v1.0)，在 **Assets** 下载发布者上传的 Skill 安装 ZIP。把安装包和 ChatGPT 导出包一起发给 Codex，再复制下面这段话。
+
+> 请安装我上传的对话年册 Skill，用原始导出包在当前对话中生成我的 2026 年报。
+
+### 3. 选择统计范围
+
+Codex 会问你选哪一种。回复 **1** 只统计 ChatGPT，回复 **2** 加入本机同账号的 Codex 记录（含归档）。生成后会得到十张单图、总览和长图。
 
 ## 额度与隐私
 
