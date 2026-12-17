@@ -2,7 +2,7 @@
 
 生成今年和 ChatGPT 对话的年度报告。可以只统计 ChatGPT，也可以加上同账号的本机 Codex 记录，暂不支持仅codex对话。
 
-<p align="center"><img src="docs/preview.jpg" width="660" alt="对话年册封面和日常集邮册，使用虚构数据"></p>
+<p align="center"><img src="docs/overview.jpg" width="960" alt="对话年册十页总览，使用虚构数据"></p>
 
 [查看十页总览](docs/overview.jpg) · 图中均为虚构数据
 
